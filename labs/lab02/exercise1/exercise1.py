@@ -64,3 +64,17 @@ else:
         fee3 = 20
 
 print(f"{plate3}: {minutes_parked3} min, RM{fee3:.2f}")
+
+
+def time_to_minutes (hour, minute): #mula ii cari berapa dia punya input yg perlu , sebab mula ii tu kita tidk tahu berapa input dia jadi run la di testing
+    return hour * 60 + minute #untuk rangka dia kau mau buat body dia dlu tapi kan kita tidk tau apa ruturn dia , jadi kasi'return 0 'la dulu baru run test untuk cari apa yg salah
+
+def calculate_parking_fee (minutes_parked):
+    if minutes_parked <= 15:
+        fee = 0
+    else:
+        extra_hours = math.ceil((minutes_parked - 60) / 60)
+        fee = 3 + extra_hours * 2 
+        if fee > 20:
+            fee = 20
+    return fee

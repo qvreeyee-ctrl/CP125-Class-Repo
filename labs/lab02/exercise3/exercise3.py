@@ -19,3 +19,6 @@ def calculate_shipping_quote(weight, destination, is_express):
     """
     # TODO: Implement this function
     pass
+
+def calculate_delivery_cost (domestic, international, express_surcharge):
+    return 0
